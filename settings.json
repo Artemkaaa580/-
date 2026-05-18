@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
+    "ip": "__Rekli1090.aternos.me:62738",
+    "port": 62738,
     "version": "1.21.1"
   },
   "position": {
